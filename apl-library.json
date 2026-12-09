@@ -1,20 +1,20 @@
 {
-  "name": "jsoncomparison",
-  "package": "jsoncomparison",
-  "version": "1.0.0",
-  "title": "مكتبة jsoncomparison — مكتبة jsoncomparison للغة APL للغة APL",
-  "description": "مكتبة jsoncomparison للغة APL. كلمات عربية للغة APL تلف حزمة jsoncomparison.",
-  "entry": "jsoncomparison_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jsoncomparison"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jsoncomparison"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jsoncomparison"
+ "name": "jsoncomparison",
+ "package": "jsoncomparison",
+ "version": "1.0.0",
+ "title": "مكتبة jsoncomparison للغة APL",
+ "description": "مكتبة jsoncomparison للغة APL. كلمات عربية للغة APL تلف حزمة jsoncomparison.",
+ "entry": "jsoncomparison_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jsoncomparison"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jsoncomparison"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jsoncomparison"
 }
